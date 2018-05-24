@@ -1,1 +1,16 @@
+The main functionality that provide this player is the possibility to add or remove extensions (plugins) that change significantly the user interface and the functionalities
+
+## What is a plugin
+A plugin is a simple dynamic library that the application loads at runtime extending the software functionalities.
+To do that you need to make a QT plugin.
+
+For more informations about QT plugin take a view on this pages:
+- [General explanation](http://doc.qt.io/qt-5/plugins-howto.html)
+- [Example of a simple plugin](http://doc.qt.io/qt-5/qtwidgets-tools-echoplugin-example.html)
+
+## How?
+Making a plugin for this player requires that the C++ interface that will be used by the QT plugin must be IPlugin.
+All the functionality exposed by your plugin must be added as **Features**.
+### Features
+
 ![main](https://user-images.githubusercontent.com/17594867/40487817-9b012170-5f65-11e8-882e-b2243bb2e1a8.png)
