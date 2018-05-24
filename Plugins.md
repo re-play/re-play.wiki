@@ -1,4 +1,4 @@
-The main functionality this player provides is the capability to add or remove extensions (plugins) that change significantly the user interface and the functionalities.
+The main functionality this player provides is the capability to add or remove extensions (plugins) that can change significantly the user interface and the functionalities.
 
 ## What is a plugin?
 A plugin is a simple dynamic library that the application loads at runtime extending the software functionalities.
