@@ -9,7 +9,7 @@ For more informations about QT plugins you should take a look at this pages:
 - [Example of a simple plugin](http://doc.qt.io/qt-5/qtwidgets-tools-echoplugin-example.html)
 
 ## How?
-Coding a plugin for this player requires that the C++ interface (that will be used by the QT plugin) is a "IPlugin".
+Coding a plugin for this player requires that the C++ interface (that will be used by the QT plugin) is a `IPlugin`.
 All the functionality exposed by your plugin must be added as **Features**.
 
 ### Features
