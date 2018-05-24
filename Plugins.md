@@ -1,6 +1,6 @@
 The main functionality that provide this player is the possibility to add or remove extensions (plugins) that change significantly the user interface and the functionalities
 
-## What is a plugin
+## What is a plugin?
 A plugin is a simple dynamic library that the application loads at runtime extending the software functionalities.
 To do that you need to make a QT plugin.
 
